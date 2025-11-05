@@ -81,7 +81,7 @@ function App() {
             </span>
           </h1>
           <p className="text-gray-300 text-lg max-w-2xl mx-auto">
-            Calculate lead quality scores based on behavioral engagement and demographic fit.
+            Calculate lead quality scores based on behavioural engagement and demographic fit.
             Built for Marketing Automation & CRM professionals.
           </p>
         </div>
@@ -90,11 +90,11 @@ function App() {
         <div className="grid md:grid-cols-2 gap-8">
           {/* Left Column - Inputs */}
           <div className="space-y-6">
-            {/* Behavioral Scoring */}
+            {/* Behavioural Scoring */}
             <div className="bg-white/5 backdrop-blur-sm rounded-xl p-6 border border-white/10">
               <h2 className="text-2xl font-bold text-white mb-6 flex items-center gap-2">
                 <span className="text-2xl">📊</span>
-                Behavioral Scoring
+                Behavioural Scoring
               </h2>
 
               <div className="space-y-4">
@@ -237,7 +237,7 @@ function App() {
 
               <div className="space-y-4">
                 <div className="flex justify-between items-center pb-3 border-b border-white/10">
-                  <span className="text-gray-300">Behavioral Score</span>
+                  <span className="text-gray-300">Behavioural Score</span>
                   <span className="text-2xl font-bold text-purple-400">{behavioralScore}</span>
                 </div>
 
